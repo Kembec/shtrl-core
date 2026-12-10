@@ -1,0 +1,2 @@
+# Secret salt for hashing client addresses in the quota table. Any long random string works locally.
+CLIENT_KEY_SALT=change-me

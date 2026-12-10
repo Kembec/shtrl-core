@@ -1,0 +1,16 @@
+# Files allowed in the public tree. A path ending in / allows everything under it.
+.dev.vars.example
+.github/workflows/ci.yml
+.gitignore
+LICENSE
+NOTICE
+README.md
+bun.lock
+export-allowlist.txt
+package.json
+tsconfig.json
+wrangler.toml
+migrations/
+scripts/
+src/
+test/

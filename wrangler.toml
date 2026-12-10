@@ -1,0 +1,26 @@
+name = "shtrl"
+main = "src/index.ts"
+compatibility_date = "2025-12-01"
+workers_dev = false
+
+# The all-zero id works for `wrangler dev --local`. For a real deployment, create your own D1
+# database and put its id here, or keep it out of the repository with an environment override.
+[[d1_databases]]
+binding = "DB"
+database_name = "shtrl"
+database_id = "00000000-0000-0000-0000-000000000000"
+migrations_dir = "migrations"
+
+[vars]
+SITE_NAME = "shtrl"
+# Hosts that serve this Worker; links pointing back at them are rejected as loops.
+SELF_HOSTS = "localhost"
+BLOCKED_HOSTS = ""
+REVIEW_HOSTS = ""
+CREATE_LIMIT_PER_HOUR = "30"
+DEFAULT_TTL_SECONDS = "86400"
+CODE_LENGTH = "8"
+CLEANUP_GRACE_SECONDS = "86400"
+
+[triggers]
+crons = ["17 * * * *"]
