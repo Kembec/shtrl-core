@@ -1,7 +1,7 @@
 shtrl-core
-Copyright 2026 Kembec
+Copyright (c) 2026 Kembec
 
-This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+Licensed under the MIT License (see LICENSE).
 
 It contains no source code copied or adapted from third parties, and the Worker
 has no runtime dependencies. Development tools are installed from npm under

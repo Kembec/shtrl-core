@@ -1,8 +1,8 @@
 {
   "name": "shtrl-core",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Self-hostable short links that expire within 24 hours: a Cloudflare Worker with D1.",
-  "license": "Apache-2.0",
+  "license": "MIT",
   "private": true,
   "type": "module",
   "scripts": {

@@ -63,4 +63,4 @@ then run `bunx wrangler d1 migrations apply shtrl --remote` and `bunx wrangler d
 
 ## Licence
 
-Apache-2.0. See `LICENSE` and `NOTICE`.
+MIT. See `LICENSE` and `NOTICE`.
